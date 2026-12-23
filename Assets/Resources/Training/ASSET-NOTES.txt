@@ -1,0 +1,40 @@
+CAPTAIN WARD / SIGNALS TRAINING
+
+Portrait: Commander.png. Original asset created with the built-in image_gen tool.
+It is a two-frame talking sprite: left half listening, right half speaking.
+
+Final image prompt:
+Use case: stylized-concept. Asset type: an ORIGINAL talking portrait sprite strip
+for a WW2 codebreaking game's commander briefing UI. One horizontal image with
+exactly two equal square frames, transparent background, no text or borders.
+Same original middle-aged British signals officer in both frames, chest-up,
+slightly facing left, salt-and-pepper moustache, olive service dress, peaked cap,
+cream shirt, dark tie, headphones around his neck. Calm, capable, a little stern.
+Expressive arcade pixel art with bold dark outlines, chunky clean pixel clusters,
+muted olive/ochre/cream, warm dramatic side lighting. No sunglasses, cigar, gun or
+real-world insignia. Left frame mouth closed; right frame mouth slightly open.
+Keep pose, size, silhouette and lighting identical. Six percent transparent
+padding. Crisp pixels, no blur, no photorealism or painterly strokes. 2:1 canvas.
+
+Commander voice: complete original tutorial sentences, synthesized locally with
+Kokoro-82M v1.0 (ONNX Q8 export), stock voice am_michael, using kokoro-onnx 0.6.1.
+The voice profile is michael-commander-spoken-170-v2. Each instruction is one
+continuous speech clip; speech is never restarted for individual written words.
+
+Profile processing: formant-preserving pitch factor 0.89, low-frequency body,
+upper-midrange presence, compression and light saturation. Pitch-preserving tempo
+processing makes the approved delivery 20% faster, toward 170 words per minute.
+The reference guides the gruff military tone:
+https://www.youtube.com/watch?v=bNWIq69gQaw
+
+Speech model (Apache 2.0): https://huggingface.co/hexgrad/Kokoro-82M
+ONNX export: https://huggingface.co/onnx-community/Kokoro-82M-v1.0-ONNX
+Synthesis engine (MIT): https://pypi.org/project/kokoro-onnx/
+The engine and model are development tools stored outside the project; only
+rendered original-script WAVs are bundled. Playback is fully offline.
+
+Tools/training_dialogue.py regenerates all AES tutorial sentences and their timing.
+Rejected chopped-syllable assets are retained only in ignored Logs for history.
+
+Briefing typeface: DejaVu Sans Condensed Bold, in ../Fonts/Briefing.ttf.
+Its accompanying license is ../Fonts/Briefing-LICENSE.txt.

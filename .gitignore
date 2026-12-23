@@ -114,3 +114,9 @@ Thumbs.db
 .env
 .env.*
 !.env.example
+
+# Per-shift player scripts and captures (kept locally between play sessions).
+/Workspace/
+
+# Local Python playthrough cache.
+__pycache__/

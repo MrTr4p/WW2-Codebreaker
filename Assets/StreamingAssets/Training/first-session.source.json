@@ -1,0 +1,138 @@
+{
+  "chapters": [
+    {
+      "at": 0.0,
+      "title": "Your mission"
+    },
+    {
+      "at": 18.537,
+      "title": "Connect the power"
+    },
+    {
+      "at": 34.402,
+      "title": "Listen on R-01"
+    },
+    {
+      "at": 60.362,
+      "title": "Install T-02"
+    },
+    {
+      "at": 81.766,
+      "title": "Capture the inner cipher"
+    },
+    {
+      "at": 154.524,
+      "title": "Probe CBC padding"
+    },
+    {
+      "at": 221.21,
+      "title": "Script the attack"
+    },
+    {
+      "at": 276.487,
+      "title": "Verify your reading"
+    },
+    {
+      "at": 290.6,
+      "title": "Send the dispatch"
+    }
+  ],
+  "captions": [
+    {
+      "at": 0.0,
+      "text": "Training example: protect 12 cities, decode the enemy order, and capture all 4 strongholds to win."
+    },
+    {
+      "at": 10.444,
+      "text": "Green pins are friendly cities. A decoded ATTACK tells you which city to reinforce."
+    },
+    {
+      "at": 18.537,
+      "text": "Click R-01's loose black plug, then its bay outlet. Flip the metal switch to boot."
+    },
+    {
+      "at": 29.402,
+      "text": "The CRT is clickable. Use its desktop icons or Start menu; Esc leans back into the room."
+    },
+    {
+      "at": 34.402,
+      "text": "Open Bash. net scan lists the simulated hosts; connect to FALCON at 10.44.0.10."
+    },
+    {
+      "at": 45.913,
+      "text": "sniff starts recording and the session countdown. R-01 reveals encrypted metadata, not the order."
+    },
+    {
+      "at": 55.7,
+      "text": "Power is shared: each PC uses 1 unit; a recorder uses 7. Stop R-01 before recording on T-02."
+    },
+    {
+      "at": 60.362,
+      "text": "Look left with A. Lift T-02 by its handle, turn back with D, and place it in an empty bay."
+    },
+    {
+      "at": 73.901,
+      "text": "Connect T-02's plug to its own outlet, then switch it on. Each computer keeps its own apps."
+    },
+    {
+      "at": 81.766,
+      "text": "In T-02 Bash, connect to FALCON. This training network grants access to authorize both endpoints."
+    },
+    {
+      "at": 88.514,
+      "text": "Authorize FALCON, then WOLF: tunnel trust 10.44.0.10 and tunnel trust 10.44.0.20."
+    },
+    {
+      "at": 101.254,
+      "text": "mitm 10.44.0.10 10.44.0.20 starts the trusted proxy and captures future inner-cipher messages."
+    },
+    {
+      "at": 144.621,
+      "text": "Stop recording to release its 7 power units. Saved intercepts remain available for analysis."
+    },
+    {
+      "at": 149.484,
+      "text": "Keep the proxy installed and stop recording. The vulnerable endpoint must remain reachable for padding probes."
+    },
+    {
+      "at": 154.524,
+      "text": "Open the AES bench. The key is hidden; the endpoint leaks only whether forged messages have valid padding."
+    },
+    {
+      "at": 165.258,
+      "text": "Start with block one, byte fifteen, and force padding 01. Change the previous block, which is the IV here."
+    },
+    {
+      "at": 204.469,
+      "text": "Confirm the response before keeping a byte. Then force 02 02 padding and work left through the block."
+    },
+    {
+      "at": 221.21,
+      "text": "Export the Python template. Complete the XOR formula and choose all ciphertext blocks to automate your probes."
+    },
+    {
+      "at": 234.073,
+      "text": "Run the attack: thirty seconds of computer time, plus one mission second for every 512 padding probes."
+    },
+    {
+      "at": 276.487,
+      "text": "Copy trial reading to paper. Use Check my reading to verify your complete transcription."
+    },
+    {
+      "at": 286.229,
+      "text": "Use checked reading in dispatch attaches the verified command order. A draft check does not submit a report."
+    },
+    {
+      "at": 290.6,
+      "text": "For this example, choose 0600, Attack, and Alder Bridge. Your own order's time and destination will vary."
+    },
+    {
+      "at": 297.634,
+      "text": "Check all fields before stamping. A false report or an expired timer lets the enemy carry out its order."
+    },
+    {
+      "at": 303.576,
+      "text": "REPORT ACCEPTED. Read the session result; the next session begins automatically after a short pause."
+    }
+  ]
+}

@@ -1,0 +1,316 @@
+{
+  "framesPerSecond": 60,
+  "voiceProfile": "michael-commander-spoken-170-v2",
+  "chapters": [
+    {
+      "at": 0.0,
+      "title": "Your mission"
+    },
+    {
+      "at": 18.537,
+      "title": "Connect the power"
+    },
+    {
+      "at": 34.402,
+      "title": "Listen on R-01"
+    },
+    {
+      "at": 60.362,
+      "title": "Install T-02"
+    },
+    {
+      "at": 81.766,
+      "title": "Capture the inner cipher"
+    },
+    {
+      "at": 154.524,
+      "title": "Probe CBC padding"
+    },
+    {
+      "at": 221.21,
+      "title": "Script the attack"
+    },
+    {
+      "at": 276.487,
+      "title": "Verify your reading"
+    },
+    {
+      "at": 290.6,
+      "title": "Send the dispatch"
+    }
+  ],
+  "captions": [
+    {
+      "at": 0.0,
+      "text": "Welcome, operator. I'm Captain Ward. We'll take this one step at a time.",
+      "callout": "YOUR FIRST AES DISPATCH",
+      "spoken": "Welcome, operator. I'm Captain Ward. We'll take this one step at a time.",
+      "seconds": 4.565,
+      "voice": "Training/Voice/ward-00-ab662ca81eab"
+    },
+    {
+      "at": 5.222,
+      "text": "Protect twelve friendly cities. Decode the enemy orders and capture all four enemy strongholds to win.",
+      "callout": "12 FRIENDLY CITIES  /  4 ENEMY STRONGHOLDS",
+      "spoken": "Protect twelve friendly cities. Decode the enemy orders and capture all four enemy strongholds to win.",
+      "seconds": 6.233,
+      "voice": "Training/Voice/ward-01-a48ec8c5ea46"
+    },
+    {
+      "at": 10.444,
+      "text": "An ATTACK order names a friendly city in danger. Decode it, then send reinforcements there.",
+      "callout": "ATTACK = REINFORCE THE NAMED FRIENDLY CITY",
+      "spoken": "An ATTACK order names a friendly city in danger. Decode it, then send reinforcements there.",
+      "seconds": 5.609,
+      "voice": "Training/Voice/ward-02-280e3dfb7903"
+    },
+    {
+      "at": 14.491,
+      "text": "A DEFEND order names guarded enemy positions. Capture an enemy stronghold they left undefended.",
+      "callout": "DEFEND = CAPTURE AN UNGUARDED ENEMY STRONGHOLD",
+      "spoken": "A DEFEND order names guarded enemy positions. Capture an enemy stronghold they left undefended.",
+      "seconds": 6.344,
+      "voice": "Training/Voice/ward-03-ac3dc7476ce5"
+    },
+    {
+      "at": 18.537,
+      "text": "Start with receiver R-01. Pick up its loose black plug and click the outlet beside its bay.",
+      "callout": "R-01: LOOSE PLUG  >  BAY OUTLET  >  METAL SWITCH",
+      "spoken": "Start with the receiver, R zero one. Pick up its loose black plug and click the outlet beside its bay.",
+      "seconds": 7.039,
+      "voice": "Training/Voice/ward-04-cfda5e379e7f"
+    },
+    {
+      "at": 29.402,
+      "text": "Flip the metal switch to boot. Click the screen to use the computer. Escape brings you back to the desk.",
+      "callout": "CLICK THE SCREEN  /  ESCAPE TO LEAN BACK",
+      "spoken": "Flip the metal switch to boot. Click the screen to use the computer. Escape brings you back to the desk.",
+      "seconds": 7.031,
+      "voice": "Training/Voice/ward-05-2c3806af252c"
+    },
+    {
+      "at": 34.402,
+      "text": "Read your session's listening lead first. Our practice target is Falcon; your lead may name another host.",
+      "callout": "briefing  /  net scan  /  EXAMPLE: net connect 10.44.0.10",
+      "spoken": "Read your session's listening lead first. Our practice target is Falcon; your lead may name another host.",
+      "seconds": 6.268,
+      "voice": "Training/Voice/ward-06-4794045a2576"
+    },
+    {
+      "at": 45.913,
+      "text": "Type sniff to start recording. This also starts your mission timer, so keep an eye on the countdown.",
+      "callout": "sniff",
+      "spoken": "Type sniff to start recording. This also starts your mission timer, so keep an eye on the countdown.",
+      "seconds": 6.328,
+      "voice": "Training/Voice/ward-07-15366b3f4384"
+    },
+    {
+      "at": 50.806,
+      "text": "The receiver records who is talking and when. Its encrypted envelopes do not reveal the enemy order.",
+      "callout": "R-01 = ENCRYPTED METADATA ONLY",
+      "spoken": "The receiver records who is talking and when. Its encrypted envelopes do not reveal the enemy order.",
+      "seconds": 6.124,
+      "voice": "Training/Voice/ward-08-7d67f8a4c69d"
+    },
+    {
+      "at": 55.7,
+      "text": "The desk shares ten power units. Stop this recorder before starting the recorder on the second computer.",
+      "callout": "sniff stop",
+      "spoken": "The desk shares ten power units. Stop this recorder before starting the recorder on the second computer.",
+      "seconds": 6.122,
+      "voice": "Training/Voice/ward-09-394316b790a4"
+    },
+    {
+      "at": 60.362,
+      "text": "Look left with A. Lift T-02 by its handle. Turn back with D and place it in an empty desk bay.",
+      "callout": "A / D: TURN  >  HANDLE: LIFT  >  EMPTY BAY: PLACE",
+      "spoken": "Look left with the A key. Lift T zero two by its handle. Turn back with the D key and place it in an empty desk bay.",
+      "seconds": 9.499,
+      "voice": "Training/Voice/ward-10-bcab50734d83"
+    },
+    {
+      "at": 73.901,
+      "text": "Connect its plug to that bay's outlet, then switch it on. Both computers share your captured files.",
+      "callout": "T-02: PLUG  >  ITS OWN OUTLET  >  METAL SWITCH",
+      "spoken": "Connect its plug to that bay's outlet, then switch it on. Both computers share your captured files.",
+      "seconds": 5.975,
+      "voice": "Training/Voice/ward-11-ce3911f32fd9"
+    },
+    {
+      "at": 81.766,
+      "text": "Use the packet addresses to choose T-02's pair. Our practice circuit runs between Falcon and Wolf.",
+      "callout": "EXAMPLE: net connect 10.44.0.10 10.44.0.20",
+      "spoken": "Use the packet addresses to choose T zero two's pair. Our practice circuit runs between Falcon and Wolf.",
+      "seconds": 6.769,
+      "voice": "Training/Voice/ward-12-cb070aea990f"
+    },
+    {
+      "at": 88.514,
+      "text": "Authorize both peers you identified in the traffic. In this example, they are Falcon and Wolf.",
+      "callout": "tunnel trust 10.44.0.10  /  tunnel trust 10.44.0.20",
+      "spoken": "Authorize both peers you identified in the traffic. In this example, they are Falcon and Wolf.",
+      "seconds": 5.914,
+      "voice": "Training/Voice/ward-13-a31261377849"
+    },
+    {
+      "at": 101.254,
+      "text": "Insert the trusted proxy for the two peers you identified. The command below is our practice circuit.",
+      "callout": "EXAMPLE: mitm 10.44.0.10 10.44.0.20",
+      "spoken": "Insert the trusted proxy for the two peers you identified. The command below is our practice circuit.",
+      "seconds": 6.077,
+      "voice": "Training/Voice/ward-14-04148f662d18"
+    },
+    {
+      "at": 113.254,
+      "text": "Watch for orders on that circuit. The proxy exposes cipher text; you must still decode the message.",
+      "callout": "WAIT FOR NEW TRAFFIC  /  WATCH PACKET CAPTURE",
+      "spoken": "Watch for orders on that circuit. The proxy exposes cipher text; you must still decode the message.",
+      "seconds": 6.042,
+      "voice": "Training/Voice/ward-15-8a8c034b33da"
+    },
+    {
+      "at": 144.621,
+      "text": "Once an order is saved, stop recording. Your intercept stays available, and seven power units are freed.",
+      "callout": "sniff stop",
+      "spoken": "Once an order is saved, stop recording. Your intercept stays available, and seven power units are freed.",
+      "seconds": 6.627,
+      "voice": "Training/Voice/ward-16-96c2350db232"
+    },
+    {
+      "at": 149.484,
+      "text": "Keep the proxy installed, but stop recording. Our padding probes need the vulnerable endpoint online.",
+      "callout": "PROXY INSTALLED  /  RECORDING STOPPED  /  NO KEY EXPORTED",
+      "spoken": "Keep the proxy installed, but stop recording. Our padding probes need the vulnerable endpoint online.",
+      "seconds": 6.256,
+      "voice": "Training/Voice/ward-17-a1ebe31c035f"
+    },
+    {
+      "at": 154.524,
+      "text": "This modern training lab stays offline. Open the CBC bench to recover the order without its secret key.",
+      "callout": "CBC PADDING ORACLE  /  MODERN TRAINING",
+      "spoken": "This modern training lab stays offline. Open the CBC bench to recover the order without its secret key.",
+      "seconds": 6.733,
+      "voice": "Training/Voice/ward-18-67a886bfa8e4"
+    },
+    {
+      "at": 165.258,
+      "text": "Inspect the IV and ciphertext rows. Byte fifteen is the rightmost byte. Edit the previous block to test a guess.",
+      "callout": "BYTE INDEX 15 = RIGHTMOST BYTE  /  FIRST TARGET PADDING: 01",
+      "spoken": "Inspect the IV and ciphertext rows. Byte fifteen is the rightmost byte. Edit the previous block to test a guess.",
+      "seconds": 7.636,
+      "voice": "Training/Voice/ward-19-116a0997d697"
+    },
+    {
+      "at": 171.14,
+      "text": "CBC decrypts a block, then XORs it with the previous block. For block one, the previous block is the IV.",
+      "callout": "PLAINTEXT = AES-DECRYPT(TARGET) XOR PREVIOUS",
+      "spoken": "CBC decrypts a block, then XORs it with the previous block. For block one, the previous block is the IV.",
+      "seconds": 7.725,
+      "voice": "Training/Voice/ward-20-89c82db05110"
+    },
+    {
+      "at": 177.021,
+      "text": "A one-byte padding ending is 01. Two padding bytes must both be 02. Each padding byte states the length.",
+      "callout": "01  /  02 02  /  03 03 03  /  ...  /  SIXTEEN 10 BYTES (HEX)",
+      "spoken": "A one-byte padding ending is 01. Two padding bytes must both be 02. Each padding byte states the length.",
+      "seconds": 7.25,
+      "voice": "Training/Voice/ward-21-cad618da2244"
+    },
+    {
+      "at": 182.903,
+      "text": "Forge the previous byte by XORing its original value, your plaintext guess, and the desired padding.",
+      "callout": "FORGED = ORIGINAL PREVIOUS XOR GUESS XOR PADDING",
+      "spoken": "Forge the previous byte by XORing its original value, your plaintext guess, and the desired padding.",
+      "seconds": 6.587,
+      "voice": "Training/Voice/ward-22-fa1966d9acd3"
+    },
+    {
+      "at": 188.785,
+      "text": "An invalid response rejects our guess. A valid response is a clue, but longer padding can fool us.",
+      "callout": "THE ENDPOINT RETURNS ONE BIT: PADDING VALID OR INVALID",
+      "spoken": "An invalid response rejects our guess. A valid response is a clue, but longer padding can fool us.",
+      "seconds": 6.518,
+      "voice": "Training/Voice/ward-23-eeed42315427"
+    },
+    {
+      "at": 194.666,
+      "text": "Flip the byte before the padding. Genuine padding 01 survives; an accidental longer ending fails.",
+      "callout": "CONFIRM THE RESPONSE  /  REJECT FALSE POSITIVES",
+      "spoken": "Flip the byte before the padding. Genuine padding 01 survives; an accidental longer ending fails.",
+      "seconds": 6.676,
+      "voice": "Training/Voice/ward-24-7fa50b55bc84"
+    },
+    {
+      "at": 204.469,
+      "text": "Keep the confirmed byte. Change the known suffix to 02 02, then recover the next byte to its left.",
+      "callout": "RECOVER RIGHT TO LEFT  /  RESET THE SUFFIX FOR EACH PADDING LENGTH",
+      "spoken": "Keep the confirmed byte. Change the known suffix to 02 02, then recover the next byte to its left.",
+      "seconds": 6.926,
+      "voice": "Training/Voice/ward-25-9755fa502da0"
+    },
+    {
+      "at": 212.839,
+      "text": "The flaw is the endpoint leaking padding errors. Authenticating ciphertext before decryption blocks this attack.",
+      "callout": "AES IS NOT BROKEN  /  THIS ENDPOINT OMITS AUTHENTICATION",
+      "spoken": "The flaw is the endpoint leaking padding errors. Authenticating ciphertext before decryption blocks this attack.",
+      "seconds": 6.682,
+      "voice": "Training/Voice/ward-26-11f25d2dab16"
+    },
+    {
+      "at": 221.21,
+      "text": "Export the attack template. Add the missing padding XOR term and choose all ciphertext block numbers.",
+      "callout": "forge(): original ^ guess ^ padding  /  BLOCKS: 1 THROUGH N",
+      "spoken": "Export the attack template. Add the missing padding XOR term and choose all ciphertext block numbers.",
+      "seconds": 6.515,
+      "voice": "Training/Voice/ward-27-feb27db170a1"
+    },
+    {
+      "at": 234.073,
+      "text": "Python repeats your experiment across the message. Probe results come from the game, not a saved answer.",
+      "callout": "30 SECONDS + 5 POWER  /  EVERY 512 PROBES COST 1 MISSION SECOND",
+      "spoken": "Python repeats your experiment across the message. Probe results come from the game, not a saved answer.",
+      "seconds": 6.072,
+      "voice": "Training/Voice/ward-28-c985fe817925"
+    },
+    {
+      "at": 276.487,
+      "text": "Import the recovered Python reading. Copy it to paper and check the complete order before dispatch.",
+      "callout": "COPY TRIAL READING TO PAPER  >  CHECK MY READING",
+      "spoken": "Import the recovered Python reading. Copy it to paper and check the complete order before dispatch.",
+      "seconds": 5.949,
+      "voice": "Training/Voice/ward-29-f5f62583fd1e"
+    },
+    {
+      "at": 286.229,
+      "text": "Once verified, use the checked reading in your dispatch. Checking a draft does not send a report.",
+      "callout": "USE CHECKED READING IN DISPATCH",
+      "spoken": "Once verified, use the checked reading in your dispatch. Checking a draft does not send a report.",
+      "seconds": 6.054,
+      "voice": "Training/Voice/ward-30-f21925b6eb79"
+    },
+    {
+      "at": 290.6,
+      "text": "Our practice order says: attack Alder Bridge at six hundred. Choose the matching time, action, and destination.",
+      "callout": "EXAMPLE ONLY: 0600  /  ATTACK  /  ALDER BRIDGE",
+      "spoken": "Our practice order says: attack Alder Bridge at six hundred. Choose the matching time, action, and destination.",
+      "seconds": 6.817,
+      "voice": "Training/Voice/ward-31-13f98f68c8c1"
+    },
+    {
+      "at": 297.634,
+      "text": "Check all three fields before you stamp. A false report has the same consequence as running out of time.",
+      "callout": "CHECK TIME + ACTION + DESTINATION  >  STAMP",
+      "spoken": "Check all three fields before you stamp. A false report has the same consequence as running out of time.",
+      "seconds": 6.667,
+      "voice": "Training/Voice/ward-32-652b03d17677"
+    },
+    {
+      "at": 303.576,
+      "text": "Well done, operator. Read the result, then follow the new listening lead for the next session.",
+      "callout": "YOUR NEXT SESSION CHANGES ITS CIRCUIT, ORDER AND KEY",
+      "spoken": "Well done, operator. Read the result, then follow the new listening lead for the next session.",
+      "seconds": 5.631,
+      "voice": "Training/Voice/ward-33-93594f4e1b94"
+    }
+  ]
+}
